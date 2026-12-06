@@ -75,9 +75,9 @@
     "sort-package-json": "^4.1.0",
     "storybook": "^10.6.8",
     "typescript": "~6.0.3",
-    "vite": "^8.3.8",
+    "vite": "^8.4.0",
     "vite-plugin-svgr": "^5.2.0",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "packageManager": "bun@1.4.5"
 }
